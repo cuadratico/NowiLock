@@ -1,4 +1,5 @@
-# update in progress...
+# Update in progress...
+## The Nowi update roadmap means that NowiLock has to wait for the release of NowiDiary.
 
 
 # NowiLock?
