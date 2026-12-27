@@ -1,5 +1,4 @@
-# Update in progress...: The Nowi update roadmap means that NowiLock has to wait for the release of NowiDiary.
-
+# The roadmap for Wi-Fi updates means that NowiShare must wait for the release of NowiDiary and the update to NowiLock
 
 # NowiLock?
 
