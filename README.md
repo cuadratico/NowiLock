@@ -1,3 +1,6 @@
+# update in progress...
+
+
 # NowiLock?
 
 NowiLock is a login manager that will let you know when someone has logged into your Android device. Logins remain encrypted under your password and the cryptographic key is stored on secure hardware.
